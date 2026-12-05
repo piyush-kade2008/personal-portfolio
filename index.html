@@ -2656,7 +2656,7 @@
                 window.location.protocol === 'file:' ||
                 (window.location.hostname && window.location.port && window.location.port !== '5000');
 
-            const API_BASE = isLocalFileOrOtherPort ? 'http://localhost:5000' : '';
+            const API_BASE = 'https://YOUR-BACKEND-NAME.onrender.com';
 
             function showStatus(type, htmlContent) {
                 statusBox.className = 'form-status ' + type;
